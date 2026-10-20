@@ -22,7 +22,7 @@ Initiated and maintained by Teloa AI Security.
 
 This independent repository publishes the public security portal to Cloudflare Pages at `security.teloa.ai`. The organization-level `teloa-ai.github.io` repository remains available for the organization homepage and shared resources.
 
-The site uses static HTML and local scripts for bilingual content and shared navigation, with Cloudflare Web Analytics for aggregated visits and performance. The assessment demo keeps responses and evidence in the browser; it does not send assessment content to analytics. Its request traffic can be inspected in Cloudflare's server-side analytics. English is the default; `?lang=zh-CN` selects Simplified Chinese.
+The site uses static HTML and local scripts for bilingual content and shared navigation, with Cloudflare Web Analytics for aggregated visits and performance. The assessment demo keeps responses and evidence in the browser; it does not send assessment content to analytics. Its request traffic can be inspected in Cloudflare's server-side analytics. English is the default. Simplified Chinese has static pages at `/zh-CN/` and `/zh-CN/report/`, so its content is readable without JavaScript. Existing `?lang=zh-CN` links redirect to the corresponding Chinese page.
 
 The baseline is an independent, self-hostable [project](https://github.com/teloa-ai/agent-baseline-assessor). This portal hosts only its demo at `/agent-baseline-assessor/`. The build retrieves the public revision pinned in `demo-project.json`; it does not add portal navigation or dependencies to the tool or architecture gallery.
 

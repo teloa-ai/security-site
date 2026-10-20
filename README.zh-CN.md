@@ -18,7 +18,7 @@ Teloa AI Security 是源于 Teloa 开发实践的 AI 安全研究与开源计划
 
 本独立仓库通过 Cloudflare Pages 发布公共安全门户 `security.teloa.ai`。组织级 `teloa-ai.github.io` 仓库保留用于组织主页与公共资源。
 
-门户使用静态 HTML 与本地脚本切换中英文内容并渲染统一导航，使用 Cloudflare Web Analytics 汇总访问与性能；基线演示的回答、证据等评估内容保存在浏览器，不发送给统计服务。演示请求量可通过 Cloudflare 服务端统计查看。默认英文，`?lang=zh-CN` 切换中文。
+门户的中英文正文均由静态 HTML 直接提供，本地脚本渲染统一导航，使用 Cloudflare Web Analytics 汇总访问与性能；基线演示的回答、证据等评估内容保存在浏览器，不发送给统计服务。演示请求量可通过 Cloudflare 服务端统计查看。默认英文，中文静态页面位于 `/zh-CN/` 和 `/zh-CN/report/`，无需 JavaScript 也能读取正文。既有 `?lang=zh-CN` 链接会转向对应中文页面。
 
 基线是可自行部署的[独立项目](https://github.com/teloa-ai/agent-baseline-assessor)。本门户仅在 `/agent-baseline-assessor/` 提供演示；构建从其公开仓库获取 `demo-project.json` 指定的版本，不给工具或架构图册注入门户导航或运行依赖。
 
