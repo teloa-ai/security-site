@@ -7,7 +7,7 @@
  --te-text:var(--te-color-neutral-900); --te-muted:var(--te-color-neutral-600);
  --te-border:var(--te-color-neutral-200); --te-subtle:var(--te-color-sage);
  --te-soft:var(--te-color-green-100); --te-paper:var(--te-color-paper);
- --te-font:Inter,"Helvetica Neue","PingFang SC","Microsoft YaHei",Arial,sans-serif;
+ --te-font:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
  --te-radius:8px; --te-target:44px;}
 .dark .teloa-site-chrome{--te-brand:#a7d3b8; --te-brand-hover:#c3e4ce; --te-text:#e5ebe7;
  --te-muted:#abb9ae; --te-border:#35433a; --te-subtle:#19221c; --te-soft:#20392b; --te-paper:#151b18;}
