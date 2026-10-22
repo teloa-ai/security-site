@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- T 字形取自正式字标 teloa.svg；森林绿与暖纸白沿用品牌色。 -->
+  <rect width="128" height="128" rx="28" fill="#294C3D"/>
+  <path fill="#F5F4ED" transform="translate(27.66 29.71) scale(.685714)" d="M0.5 -2.5 105.5 -2.5 105.5 11.0153 60.449 11.0153 60.449 102.5 45.551 102.5 45.551 11.0153 0.5 11.0153Z"/>
+</svg>

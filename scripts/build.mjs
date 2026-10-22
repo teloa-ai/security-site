@@ -15,7 +15,7 @@ try{
   execFileSync('git',['-C',checkout,'checkout','--quiet','--detach','FETCH_HEAD'])
   await rm(output,{recursive:true,force:true})
   await mkdir(output,{recursive:true})
-  for(const entry of ['index.html','404.html','assets','report','zh-CN','.well-known','robots.txt','sitemap.xml'])await cp(resolve(root,entry),resolve(output,entry),{recursive:true})
+  for(const entry of ['index.html','404.html','favicon.ico','assets','report','zh-CN','.well-known','robots.txt','sitemap.xml'])await cp(resolve(root,entry),resolve(output,entry),{recursive:true})
   const target=resolve(output,demo.path),tool=resolve(checkout,'03-tool')
   await mkdir(target,{recursive:true})
   for(const entry of ['index.html','architecture.html','assets','data','vendor','offline'])await cp(resolve(tool,entry),resolve(target,entry),{recursive:true})
