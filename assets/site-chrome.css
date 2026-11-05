@@ -25,30 +25,30 @@
 .teloa-site-chrome .ui-icon{width: 20px; height: 20px; flex: 0 0 auto;}
 .teloa-site-chrome .action-icon{width: 18px; height: 18px;}
 .teloa-site-chrome .github-mark{color: var(--ink);}
-.teloa-site-chrome .button{display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 22px; border: 1px solid var(--green); border-radius: 8px; background: var(--green); color: #fff; font-size: var(--text-small); font-weight: 550; line-height: 1.5; transition: background .18s, box-shadow .18s;}
+.teloa-site-chrome .button{display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 22px; border: 1px solid var(--green); border-radius: 8px; background: var(--green); color: #fff; font-size: var(--text-small); font-weight: 500; line-height: 1.5; transition: background .18s, box-shadow .18s;}
 .teloa-site-chrome .button:hover{background: var(--green-hover); box-shadow: 0 3px 8px #243d3018;}
 .teloa-site-chrome .button:active{box-shadow: none; background: #203e2e;}
 .teloa-site-chrome .button-small{min-height: 44px; padding: 10px 17px; font-size: var(--text-small);}
 .teloa-site-chrome .icon-button{display: grid; place-items: center; min-width: 44px; min-height: 44px; padding: 0; border: 0; border-radius: 8px; background: none; font-size: 26px; line-height: 1;}
 .teloa-site-chrome .icon-button:hover{background: var(--green-soft);}
 .teloa-site-chrome .site-header{position: sticky; top: 0; z-index: 20; background: var(--paper); border-bottom: 1px solid var(--line);}
-.teloa-site-chrome .nav-wrap{max-width: 1320px; margin: auto; padding: 18px 40px; display: flex; align-items: center; justify-content: space-between; gap: 24px;}
-.teloa-site-chrome .brand{display: inline-flex; align-items: center; gap: 18px; min-height: 44px;}
+.teloa-site-chrome .nav-wrap{max-width: 1240px; margin: auto; padding: 16px 40px; display: flex; align-items: center; justify-content: space-between; gap: 16px;}
+.teloa-site-chrome .brand{display: inline-flex; align-items: center; gap: 18px; min-height: 44px; flex-shrink: 0;}
 .teloa-site-chrome .brand img{width: 112px; height: auto;}
 .teloa-site-chrome .brand > span{border-left: 1px solid #bdc8b8; padding-left: 18px; font-size: var(--text-small); letter-spacing: .25px; color: var(--muted); white-space: nowrap;}
 .teloa-site-chrome #teloa-main-nav{display: flex; align-items: center; gap: 18px;}
-.teloa-site-chrome #teloa-main-nav > a{display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-small); color: var(--muted); transition: color .18s;}
+.teloa-site-chrome #teloa-main-nav > a{display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 400; line-height: 1.5; white-space: nowrap; color: var(--muted); transition: color .18s;}
 .teloa-site-chrome #teloa-main-nav > a:hover{color: var(--ink);}
 .teloa-site-chrome #teloa-main-nav > .nav-github{min-width: 44px; padding-left: 18px; border-left: 1px solid var(--line); color: var(--ink);}
 .teloa-site-chrome #teloa-main-nav .nav-github .github-mark{color: currentColor;}
 .teloa-site-chrome #teloa-main-nav > a[aria-current="page"]{color: var(--green); text-decoration: underline; text-underline-offset: 6px;}
-.teloa-site-chrome #teloa-main-nav > .button,.teloa-site-chrome #teloa-main-nav > .button:hover{color: #fff;}
+.teloa-site-chrome #teloa-main-nav > .button,.teloa-site-chrome #teloa-main-nav > .button:hover{color: #fff; font-weight: 500;}
 .teloa-site-chrome .menu-toggle{display: none;}
 .teloa-site-chrome .language-menu{position: relative;}
 .teloa-site-chrome .language-menu > summary{display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 8px; color: var(--muted);}
 .teloa-site-chrome .language-menu > summary:hover,.teloa-site-chrome .language-menu[open] > summary{color: var(--ink); background: var(--green-soft);}
 .teloa-site-chrome .language-options{position: absolute; top: calc(100% + 8px); right: 0; z-index: 30; min-width: 150px; padding: 6px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); box-shadow: 0 8px 24px #25381b14;}
-.teloa-site-chrome .language-options a{display: flex; align-items: center; min-height: 40px; padding: 8px 12px; border-radius: 6px; color: var(--ink); font-size: var(--text-small); white-space: nowrap;}
+.teloa-site-chrome .language-options a{display: flex; align-items: center; min-height: 44px; padding: 8px 12px; border-radius: 6px; color: var(--ink); font-size: var(--text-small); white-space: nowrap;}
 .teloa-site-chrome .language-options a:hover,.teloa-site-chrome .language-options a[aria-current]{background: var(--green-soft); color: var(--green);}
 @media (max-width: 1100px){.teloa-site-chrome .site-header .brand > span{display: none;}
 .teloa-site-chrome #teloa-main-nav{gap: 20px;}
@@ -63,7 +63,7 @@
 .teloa-site-chrome .menu-toggle[aria-expanded="true"] span:last-child{transform: translateY(-3.5px) rotate(-45deg);}
 .teloa-site-chrome #teloa-main-nav{display: none; position: absolute; top: 100%; left: 0; right: 0; max-height: calc(100dvh - 100%); overflow-y: auto; overscroll-behavior: contain; padding: 12px 30px 24px; border-bottom: 1px solid var(--line); background: var(--paper); flex-direction: column; align-items: stretch; gap: 4px; box-shadow: 0 12px 24px #25381b08;}
 .teloa-site-chrome #teloa-main-nav.open{display: flex;}
-.teloa-site-chrome #teloa-main-nav > a{min-height: 44px; padding: 9px 0; font-size: var(--text-small);}
+.teloa-site-chrome #teloa-main-nav > a{min-height: 48px; padding: 12px 0; font-size: 16px;}
 .teloa-site-chrome #teloa-main-nav > .nav-github{margin-top: 8px; padding: 10px 0 4px; border-left: 0; border-top: 1px solid var(--line);}
 .teloa-site-chrome #teloa-main-nav > .button{margin-top: 8px;}
 .teloa-site-chrome .language-menu{align-self: flex-start;}
@@ -111,14 +111,14 @@
 }
 @container teloa-footer (max-width: 640px){.teloa-site-chrome .site-footer .section-shell{padding-inline: 24px;}
 }
-
 /* Release notice */
 .teloa-site-chrome{--te-release-notice-height:44px;--te-release-notice-bg:var(--te-color-green-700);--te-release-notice-hover:var(--te-color-green-800);--te-release-notice-text:var(--te-color-paper)}
 .teloa-site-chrome .release-notice{box-sizing:border-box;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:0 20px;width:100%;height:var(--te-release-notice-height);padding:8px 20px;background:var(--te-release-notice-bg);color:var(--te-release-notice-text);font-family:var(--te-font);font-size:14px;font-weight:500;line-height:20px;text-align:center;text-decoration:none}
 .teloa-site-chrome .release-notice:visited{color:var(--te-release-notice-text)}
 .teloa-site-chrome .release-notice:hover{background:var(--te-release-notice-hover);color:var(--te-release-notice-text)}
-.teloa-site-chrome .release-notice-action{white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+.teloa-site-chrome .release-notice-action{display:inline-flex;align-items:center;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+.teloa-site-chrome .release-notice-action svg{flex:none;margin-left:5px}
 .teloa-site-chrome .release-notice:focus-visible{outline:2px solid var(--te-release-notice-text)!important;outline-offset:-5px!important}
-@media(max-width:600px){.teloa-site-chrome{--te-release-notice-height:60px}
-.teloa-site-chrome .release-notice{flex-direction:column;gap:0;padding-inline:12px;font-size:13px}
+@media(max-width:600px){.teloa-site-chrome{--te-release-notice-height:80px}
+.teloa-site-chrome .release-notice{flex-direction:column;flex-wrap:nowrap;gap:0;padding-inline:12px;font-size:13px}
 }
