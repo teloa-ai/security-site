@@ -6,16 +6,16 @@
 
 Teloa AI Security is an AI security research and open-source initiative rooted in Teloa development. It focuses on agent identity, authorization, execution boundaries, and security governance, turning design experience into an open baseline, reference architectures, and assessment tools.
 
-Public security site: [security.teloa.ai](https://security.teloa.ai/)
+Public security site: [security.teloa.ai](https://teloa.dev/security/)
 
-[Teloa website](https://www.teloa.ai/en/) · [Docs](https://docs.teloa.ai/en/) · [Marketplace](https://market.teloa.ai/en/) · [Blog](https://www.teloa.ai/en/blog/) · [Security reports](https://security.teloa.ai/report/?lang=en)
+[Teloa website](https://teloa.dev/en/) · [Docs](https://teloa.dev/docs/en/) · [Marketplace](https://teloa.dev/market/en/) · [Blog](https://teloa.dev/en/blog/) · [Security reports](https://teloa.dev/security/report/?lang=en)
 
 Initiated and maintained by Teloa AI Security.
 
 ## Open projects
 
-- [Agent security baseline assessment](https://security.teloa.ai/agent-baseline-assessor/?lang=en)
-- [Multilingual reference architectures](https://security.teloa.ai/agent-baseline-assessor/01-standard/diagrams/?lang=en)
+- [Agent security baseline assessment](https://teloa.dev/security/agent-baseline-assessor/?lang=en)
+- [Multilingual reference architectures](https://teloa.dev/security/agent-baseline-assessor/01-standard/diagrams/?lang=en)
 - [Project repository and documentation](https://github.com/teloa-ai/agent-baseline-assessor)
 
 ## Deployment
@@ -30,7 +30,7 @@ With Node.js 22+ and Git installed, run `npm test` to assemble and check `dist/`
 
 If automatic Cloudflare Web Analytics injection is enabled, exclude `/agent-baseline-assessor/` with a hostname-and-path configuration rule. Portal analytics remain enabled; the independent demo retains its `connect-src 'none'` policy.
 
-Report security issues via [security@teloa.ai](mailto:security@teloa.ai) and follow the [project-specific guidance](https://security.teloa.ai/report/?lang=en). Machine-readable contact information is available at [security.txt](https://security.teloa.ai/.well-known/security.txt).
+Report security issues via [security@teloa.ai](mailto:security@teloa.ai) and follow the [project-specific guidance](https://teloa.dev/security/report/?lang=en). Machine-readable contact information is available at [security.txt](https://teloa.dev/security/.well-known/security.txt).
 
 See [brand assets](assets/README.md) for the rights associated with the brand and squirrel artwork.
 
