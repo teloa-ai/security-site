@@ -23,18 +23,19 @@ try{
   await cp(resolve(checkout,'01-standard/diagrams'),resolve(target,'01-standard/diagrams'),{recursive:true})
   await cp(resolve(checkout,'02-usage/examples'),resolve(target,'examples'),{recursive:true})
   for(const name of ['LICENSE','LICENSE-DOCS'])await cp(resolve(checkout,name),resolve(target,name))
-  // Preserve the demo's response controls and allow only its exact inline scripts.
+  // Preserve the demo's response controls and enforce zero inline scripts.
   const sourceHeaders=await readFile(resolve(tool,'_headers'),'utf8')
   const hashes=[]
-  for(const name of ['architecture.html','01-standard/diagrams/index.html']){
+  for(const name of ['index.html','architecture.html','01-standard/diagrams/index.html']){
     const html=await readFile(resolve(target,name),'utf8')
-    for(const match of html.matchAll(/<script>([\s\S]*?)<\/script>/g))hashes.push("'sha256-"+createHash('sha256').update(match[1]).digest('base64')+"'")
+    for(const match of html.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)){
+      if(match[1].trim())hashes.push("'sha256-"+createHash('sha256').update(match[1]).digest('base64')+"'")
+    }
   }
   const lines=sourceHeaders.trimEnd().split('\n').slice(1)
   const csp=lines.find(line=>line.trimStart().startsWith('Content-Security-Policy:'))
-  if(!csp||hashes.length!==2)throw Error('Unexpected demo security policy or inline scripts')
+  if(!csp||hashes.length!==0)throw Error('Unexpected demo security policy or inline scripts')
   const common=lines.filter(line=>line!==csp).join('\n')
-  const demoCsp=csp.replace("script-src 'self'","script-src 'self' "+hashes.join(' '))
-  await writeFile(resolve(output,'_headers'),'/*\n'+common+'\n\n/'+demo.path+'/*\n'+demoCsp+'\n')
+  await writeFile(resolve(output,'_headers'),'/*\n'+common+'\n\n/'+demo.path+'/*\n'+csp+'\n')
   console.log('Built security portal with standalone demo '+demo.revision)
 }finally{await rm(checkout,{recursive:true,force:true})}
